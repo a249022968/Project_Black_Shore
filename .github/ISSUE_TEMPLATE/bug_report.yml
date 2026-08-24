@@ -1,0 +1,26 @@
+name: Bug report / 缺陷报告
+description: Report a reproducible defect / 报告可复现的缺陷
+title: "[Bug / 缺陷]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description / 问题描述
+      description: What happened, and what did you expect? / 实际发生了什么，预期行为是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction / 复现步骤
+      description: Include minimal steps, target board, tool versions, and logs without secrets. / 请提供最小步骤、目标板、工具版本及不含秘密的日志。
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check / 安全检查
+      options:
+        - label: I removed credentials, personal information, and unsafe RF instructions. / 我已移除凭据、个人信息和不安全的射频说明。
+          required: true

@@ -1,0 +1,31 @@
+{
+  "project": {
+    "name_cn": "黑岸",
+    "name_en": "Project Black Shore",
+    "version": "0.1.0-draft",
+    "tagline_zh_cn": "我们发出信号，不是为了被拯救，而是为了被记住。",
+    "tagline_en": "We transmit a signal not to be rescued, but to be remembered.",
+    "languages": ["zh-CN", "en"]
+  },
+  "primary_mcu": "ESP32-S3",
+  "framework": "PlatformIO + Arduino",
+  "implementation_direction": "safe optical beacon + optical receiver",
+  "forbidden_or_out_of_scope": [
+    "unlicensed 1420.40575177 MHz transmission",
+    "RF power amplifier implementation for protected bands",
+    "instructions enabling illegal RF emission"
+  ],
+  "commercial_channels": ["GitHub", "小红书", "闲鱼", "Bilibili"],
+  "support_channels": ["支付宝", "微信", "GitHub FUNDING.yml"],
+  "mvp": {
+    "transmitter": "ESP32-S3 + LED/MOSFET + NTP + OOK/Manchester",
+    "receiver": "ESP32 + photodiode/comparator + Manchester decoder",
+    "range_target": "1-3m indoor prototype"
+  },
+  "coding_preferences": {
+    "language": "C++17 + Python 3.11+",
+    "comments": "Chinese or bilingual detailed comments where useful",
+    "tests": true,
+    "ci": true
+  }
+}

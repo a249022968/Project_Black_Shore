@@ -1,0 +1,13 @@
+{
+  "name": "BlackShoreProtocol",
+  "version": "0.1.0",
+  "description": "Project Black Shore Protocol v1 encoder, decoder, and CRC32C / 编解码与校验库",
+  "keywords": ["protocol", "crc32c", "optical"],
+  "license": "Apache-2.0",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src"
+  }
+}

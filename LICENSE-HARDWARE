@@ -1,0 +1,21 @@
+Project Black Shore hardware design files are licensed under the
+CERN Open Hardware Licence Version 2 - Strongly Reciprocal
+(SPDX-License-Identifier: CERN-OHL-S-2.0).
+
+The authoritative license text is published by CERN at:
+https://ohwr.org/cern_ohl_s_v2.txt
+
+Copyright 2026 Project Black Shore contributors.
+
+This notice applies to source and documentation under hardware/ and to
+hardware-design source files explicitly marked CERN-OHL-S-2.0. It does not
+apply to software, general project documentation, third-party components,
+project names, trademarks, or brand assets.
+
+You may redistribute and modify these hardware sources and make products
+from them only under the terms of CERN-OHL-S-2.0. Preserve this notice and
+the applicable source-location notice when redistributing covered material.
+
+中文说明（不替代英文许可条款）：
+Project Black Shore 的适用硬件设计文件采用 CERN-OHL-S-2.0。再分发、修改或
+制造产品时必须遵守上方链接中的权威英文许可文本，并保留本声明及适用的源码位置声明。

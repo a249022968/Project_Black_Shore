@@ -1,0 +1,24 @@
+name: C++ Host CI / C++ 主机持续集成
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure / 配置
+        run: cmake -S . -B build -DBLACK_SHORE_BUILD_TESTS=ON
+      - name: Build / 构建
+        run: cmake --build build --config Release
+      - name: Test / 测试
+        run: ctest --test-dir build -C Release --output-on-failure

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "black-shore-protocol"
+version = "0.1.0"
+description = "Project Black Shore Protocol v1 encoder and decoder / 编解码器"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Project Black Shore contributors" }]
+dependencies = []
+
+[project.scripts]
+black-shore-encode = "tools.black_shore_protocol.cli:encode_main"
+black-shore-decode = "tools.black_shore_protocol.cli:decode_main"
+
+[tool.setuptools.packages.find]
+include = ["tools*"]

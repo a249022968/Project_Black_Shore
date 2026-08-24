@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use Project Black Shore, please cite this repository. / 如果使用 Project Black Shore，请引用本仓库。"
+title: "Project Black Shore"
+type: software
+version: 0.1.0-draft
+date-released: 2026-08-23
+license: Apache-2.0
+authors:
+  - name: "Project Black Shore contributors"

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "protocol_version": 1,
+  "sync_word_hex": "42534831",
+  "byte_order": "big-endian",
+  "crc32c_check": {
+    "input_ascii": "123456789",
+    "expected_hex": "e3069283"
+  },
+  "vectors": [
+    {
+      "name": "minimal-v1",
+      "description": "Minimum valid beacon with the four-byte payload envelope and no TLVs.",
+      "description_zh_cn": "仅包含四字节载荷信封且没有 TLV 的最小有效信标。",
+      "frame": {
+        "version": 1,
+        "message_type": 1,
+        "sequence": 1,
+        "unix_time_ms": 0,
+        "transmitter_id_hex": "00112233445566778899aabbccddeeff",
+        "payload": {
+          "version": 1,
+          "reference_frame": 0,
+          "coordinate_format": 0,
+          "tlvs": []
+        }
+      },
+      "payload_length": 4,
+      "payload_hex": "01000000",
+      "crc32c_hex": "9103651d",
+      "frame_hex": "425348310101000400000001000000000000000000112233445566778899aabbccddeeff010000009103651d"
+    },
+    {
+      "name": "tlv-v1",
+      "description": "Beacon with solar-system barycentric reference, UTF-8 fields, and an unknown experimental TLV.",
+      "description_zh_cn": "包含太阳系质心参考、UTF-8 字段及未知实验 TLV 的信标。",
+      "frame": {
+        "version": 1,
+        "message_type": 1,
+        "sequence": 42,
+        "unix_time_ms": 1787467200123,
+        "transmitter_id_hex": "ffeeddccbbaa99887766554433221100",
+        "payload": {
+          "version": 1,
+          "reference_frame": 1,
+          "coordinate_format": 0,
+          "tlvs": [
+            {
+              "type": 1,
+              "value_hex": "626c61636b2d73686f7265",
+              "text": "black-shore"
+            },
+            {
+              "type": 2,
+              "value_hex": "e8aeb0e4bd8fe68891e4bbac",
+              "text": "记住我们"
+            },
+            {
+              "type": 128,
+              "value_hex": "deadbeef"
+            }
+          ]
+        }
+      },
+      "payload_length": 40,
+      "payload_hex": "0101000001000b626c61636b2d73686f726502000ce8aeb0e4bd8fe68891e4bbac800004deadbeef",
+      "crc32c_hex": "e61a4357",
+      "frame_hex": "42534831010100280000002a000001a02d58f67bffeeddccbbaa998877665544332211000101000001000b626c61636b2d73686f726502000ce8aeb0e4bd8fe68891e4bbac800004deadbeefe61a4357"
+    }
+  ]
+}
